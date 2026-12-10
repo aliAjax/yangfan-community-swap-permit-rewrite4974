@@ -1,0 +1,14 @@
+{
+  "key": "main",
+  "policy": {
+    "keywords": {
+      "neighborhood": 1,
+      "exchange": 1,
+      "glass": 2,
+      "repair": 2
+    },
+    "margin": 1,
+    "depth": 5,
+    "expired_after": 300
+  }
+}
